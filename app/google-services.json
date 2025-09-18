@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "137756466587",
+    "project_id": "absensi-pegawai-a1217",
+    "storage_bucket": "absensi-pegawai-a1217.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:137756466587:android:3a11aa0cb7c56aca62d53e",
+        "android_client_info": {
+          "package_name": "tugas.akhir.presensipegawai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKJK0nrGliTGVNlDKIzVIrOy-oKYfYC8c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

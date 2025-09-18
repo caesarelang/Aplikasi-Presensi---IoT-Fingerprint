@@ -1,0 +1,20 @@
+<!-- res/menu/bottom_nav_menu.xml -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@android:drawable/ic_lock_idle_alarm"
+        android:title="Real-time" />
+    <item
+        android:id="@+id/nav_alias"
+        android:icon="@android:drawable/ic_menu_my_calendar"
+        android:title="Pegawai" />
+    <item
+        android:id="@+id/nav_presensi"
+        android:icon="?attr/actionModePasteDrawable"
+        android:title="Rekap" />
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/pp"
+        android:iconTint="@color/white"
+        android:title="Profile" />
+</menu>
